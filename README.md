@@ -1,16 +1,22 @@
-# carbookingapp
+# Car Rental Booking App (MVP)
 
-A new Flutter project.
+A simple multi-screen mobile application built with **Flutter** as a technical assignment.  
+This app demonstrates a basic car rental booking flow using mock data and clean architecture.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Welcome / Login screen (mock login – any non-empty credentials work)
+- Car list page displaying available cars with mock data
+- Car detail page showing pricing, specifications, and availability
+- Booking form to enter customer name, pickup/drop-off dates, and location
+- Booking confirmation page with summary and total price calculation
 
-A few resources to get you started if this is your first Flutter project:
+## Tech Stack
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- **Flutter** (latest stable version)
+- **Provider** for state management
+- **intl** package for date formatting
+- No backend – all data is mocked locally
+- Clean folder structure and readable code
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Folder Structure
